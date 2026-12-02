@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed>
     <title>ЕКС НВД</title>
-    <updated>2026-09-30 14:22:58</updated>
+    <updated>2026-12-02 16:10:49</updated>
     <AgencyID>24534</AgencyID>
     <Offers>
         <Item>
@@ -6936,6 +6936,52 @@
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties110135/_file6a955fae752fe-06-stamped.png</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties110135/_file6a955fae7a7e8-09-stamped.png</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties110135/_file6a955fae7d031-12-stamped.png</Image>
+            </Images>
+            <ImageChanged>1</ImageChanged>
+        </Item>
+        <Item>
+            <UniqueEstateID>113933</UniqueEstateID>
+            <OfferType>2</OfferType>
+            <OfferTypeName>продава</OfferTypeName>
+            <EstateType>9</EstateType>
+            <EstateTypeName>Тристаен апартамент</EstateTypeName>
+            <BuildType>3</BuildType>
+            <BuildTypeName>Панел</BuildTypeName>
+            <Floor>4</Floor>
+            <FloorAll>4</FloorAll>
+            <DateOfActuality>1969-01-01</DateOfActuality>
+            <Price>245000</Price>
+            <CurrencyID>4</CurrencyID>
+            <CurrencyName>EUR</CurrencyName>
+            <SurfaceAll>80</SurfaceAll>
+            <EstateRegion>11</EstateRegion>
+            <EstateRegionName>Бургас</EstateRegionName>
+            <EstateSubRegion>558</EstateSubRegion>
+            <EstateSubRegionName>Лазур</EstateSubRegionName>
+            <BrokerID>335987</BrokerID>
+            <BrokerName>Клиентски Център</BrokerName>
+            <BrokerPhone>0887779990</BrokerPhone>
+            <WorksWithColleagues>1</WorksWithColleagues>
+            <WithCommission>1</WithCommission>
+            <ExclusiveContract>0</ExclusiveContract>
+            <Description><![CDATA[ЕКС НВД представя на Вашето внимание тристаен в Лазур!
+
+МЕСТОПОЛОЖЕНИЕ: Лазур.
+
+СЪСТОЯНИЕ: - Избери -.
+
+Заповядайте да Ви го покажем. Свържете се с нас и цитирайте кода към имота: 113933]]></Description>
+            <Images>
+                <Image type="main">https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669a81f-1c179588603575665_sQ-stamped.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669db89-1c179588603575665_Sz-stamped.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669fd6b-1c179588603575665_x-stamped.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f66a2028-1c179588603575665_YP--1--stamped.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f66a4187-1c179588603575665_yP-stamped.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73bcbe4-1c179588603575665_sQ.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73bf473-1c179588603575665_Sz.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c14d9-1c179588603575665_x.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c369e-1c179588603575665_YP--1-.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c5787-1c179588603575665_yP.jpg</Image>
             </Images>
             <ImageChanged>1</ImageChanged>
         </Item>
