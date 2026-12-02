@@ -7084,5 +7084,54 @@
       "long": ""
     },
     "user_type": "company"
+  },
+  {
+    "out_id": "113933",
+    "subcat_id": "456",
+    "region_name": "Бургас",
+    "location_name": "Бургас",
+    "section_name": "Лазур",
+    "section_string": "Лазур",
+    "price": "245000",
+    "currency": "EUR",
+    "images": [
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669a81f-1c179588603575665_sQ-stamped.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669db89-1c179588603575665_Sz-stamped.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f669fd6b-1c179588603575665_x-stamped.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f66a2028-1c179588603575665_YP--1--stamped.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f66a4187-1c179588603575665_yP-stamped.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73bcbe4-1c179588603575665_sQ.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73bf473-1c179588603575665_Sz.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c14d9-1c179588603575665_x.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c369e-1c179588603575665_YP--1-.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c5787-1c179588603575665_yP.jpg"
+    ],
+    "name": "Тристаен апартамент в Лазур!",
+    "desc": "ЕКС НВД представя на Вашето внимание тристаен в Лазур!\n\nМЕСТОПОЛОЖЕНИЕ: Лазур.\n\nСЪСТОЯНИЕ: - Избери -.\n\nЗаповядайте да Ви го покажем. Свържете се с нас и цитирайте кода към имота: 113933",
+    "type": "Тристаен апартамент",
+    "area": "80",
+    "construction_type": "Панел",
+    "construction_year": "1969",
+    "floor_number": "4",
+    "floor_position": "Непоследен",
+    "construction_stage": "Готов (завършен)",
+    "features": [],
+    "contacts": {
+      "phones": [
+        "0887779990",
+        "0882009283"
+      ],
+      "email": "xnvd.company@gmail.com",
+      "website": "http://www.xnvd.bg",
+      "hide_name": "FALSE",
+      "hide_location": "FALSE",
+      "hide_address": "FALSE",
+      "hide_website": "FALSE"
+    },
+    "map": {
+      "lat": "",
+      "long": ""
+    },
+    "user_type": "company"
   }
 ]
