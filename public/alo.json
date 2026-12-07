@@ -7135,5 +7135,57 @@
       "long": ""
     },
     "user_type": "company"
+  },
+  {
+    "out_id": "114413",
+    "subcat_id": "526",
+    "region_name": "Бургас",
+    "location_name": "с.Брястовец",
+    "section_name": "",
+    "section_string": "",
+    "price": "106356",
+    "currency": "EUR",
+    "images": [
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66204022-001.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66207542-002.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662097a6-003.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6620c357-004.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6620ec21-005.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66210ec4-006.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66213e35-007.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662164b5-008.jpg",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66218982-009.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621ab38-010.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621cf13-011.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621f958-012.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662229a5-013.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66225033-014.png",
+      "https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662276c0-015.png"
+    ],
+    "name": "Парцел за строителство в Брястовец!",
+    "desc": "Обява № 10896220ПРОМОТИРАЙ Цена на имота106 356 € 6 €/кв.мЦената е по-висока от средната на кв.м. за село Брястовец. Местоположение м.Локвата-м.Жибека- На граница с вилна зона Брястовете, село Брястовец, област Бургас Виж Брястовец на картата Вид Земеделска земя Площ (кв.м) 17726 кв.м Категория трета категория Особености Делима До път",
+    "deal_type": "Продажба",
+    "area": "17726",
+    "regulation": "Не е в регулация",
+    "features": [
+      "Делим"
+    ],
+    "contacts": {
+      "phones": [
+        "0887779990",
+        "0882009283"
+      ],
+      "email": "xnvd.company@gmail.com",
+      "website": "http://www.xnvd.bg",
+      "hide_name": "FALSE",
+      "hide_location": "FALSE",
+      "hide_address": "FALSE",
+      "hide_website": "FALSE"
+    },
+    "map": {
+      "lat": "",
+      "long": ""
+    },
+    "user_type": "company"
   }
 ]
