@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed>
     <title>ЕКС НВД</title>
-    <updated>2026-12-02 16:15:44</updated>
+    <updated>2026-12-07 18:37:26</updated>
     <AgencyID>24534</AgencyID>
     <Offers>
         <Item>
@@ -6982,6 +6982,49 @@
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c14d9-1c179588603575665_x.jpg</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c369e-1c179588603575665_YP--1-.jpg</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties113933/_file6b0c4f73c5787-1c179588603575665_yP.jpg</Image>
+            </Images>
+            <ImageChanged>1</ImageChanged>
+        </Item>
+        <Item>
+            <UniqueEstateID>114413</UniqueEstateID>
+            <OfferType>2</OfferType>
+            <OfferTypeName>продава</OfferTypeName>
+            <EstateType>16</EstateType>
+            <EstateTypeName>Парцел</EstateTypeName>
+            <BuildType></BuildType>
+            <BuildTypeName></BuildTypeName>
+            <Price>106356</Price>
+            <CurrencyID>4</CurrencyID>
+            <CurrencyName>EUR</CurrencyName>
+            <SurfaceAll>17726</SurfaceAll>
+            <EstateRegion>12</EstateRegion>
+            <EstateRegionName>Бургас област</EstateRegionName>
+            <EstateSubRegion>5985</EstateSubRegion>
+            <EstateSubRegionName>с.Брястовец</EstateSubRegionName>
+            <BrokerID>335987</BrokerID>
+            <BrokerName>Клиентски Център</BrokerName>
+            <BrokerPhone>0887779990</BrokerPhone>
+            <WorksWithColleagues>1</WorksWithColleagues>
+            <WithCommission>1</WithCommission>
+            <ExclusiveContract>0</ExclusiveContract>
+            <Description><![CDATA[Обява № 10896220ПРОМОТИРАЙ Цена на имота106 356 € 6 €/кв.мЦената е по-висока от средната на кв.м. за село Брястовец. Местоположение м.Локвата-м.Жибека- На граница с вилна зона Брястовете, село Брястовец, област Бургас Виж Брястовец на картата Вид Земеделска земя Площ (кв.м) 17726 кв.м Категория трета категория Особености Делима До път]]></Description>
+            <Images>
+                <Image type="main">https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66204022-001.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66207542-002.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662097a6-003.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6620c357-004.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6620ec21-005.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66210ec4-006.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66213e35-007.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662164b5-008.jpg</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66218982-009.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621ab38-010.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621cf13-011.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d6621f958-012.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662229a5-013.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66225033-014.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d662276c0-015.png</Image>
+                <Image>https://portal.xnvd.bg/files/property_files/Selling_properties114413/_file6b16d66229d56-016.png</Image>
             </Images>
             <ImageChanged>1</ImageChanged>
         </Item>
