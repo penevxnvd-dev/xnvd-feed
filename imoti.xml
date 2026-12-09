@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <feed>
     <title>ЕКС НВД</title>
-    <updated>2026-12-09 11:31:05</updated>
+    <updated>2026-12-09 12:43:33</updated>
     <AgencyID>24534</AgencyID>
     <Offers>
         <Item>
@@ -85,6 +85,114 @@ ID: 111247]]></Description>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties111247/_file6b191e845abe7-010.jpg</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties111247/_file6b191e845c14c-011.jpg</Image>
                 <Image>https://portal.xnvd.bg/files/property_files/Selling_properties111247/_file6b191e845d565-012.jpg</Image>
+            </Images>
+            <ImageChanged>1</ImageChanged>
+        </Item>
+        <Item>
+            <UniqueEstateID>88696</UniqueEstateID>
+            <OfferType>2</OfferType>
+            <OfferTypeName>продава</OfferTypeName>
+            <EstateType>5</EstateType>
+            <EstateTypeName>Едностаен апартамент</EstateTypeName>
+            <BuildType>2</BuildType>
+            <BuildTypeName>Тухла</BuildTypeName>
+            <Floor>7</Floor>
+            <FloorAll>13</FloorAll>
+            <Price>42500</Price>
+            <CurrencyID>4</CurrencyID>
+            <CurrencyName>EUR</CurrencyName>
+            <SurfaceAll>30</SurfaceAll>
+            <EstateRegion>11</EstateRegion>
+            <EstateRegionName>Бургас</EstateRegionName>
+            <EstateSubRegion>560</EstateSubRegion>
+            <EstateSubRegionName>Меден Рудник</EstateSubRegionName>
+            <BrokerID>335987</BrokerID>
+            <BrokerName>Клиентски Център</BrokerName>
+            <BrokerPhone>0887779990</BrokerPhone>
+            <WorksWithColleagues>1</WorksWithColleagues>
+            <WithCommission>1</WithCommission>
+            <ExclusiveContract>0</ExclusiveContract>
+            <Description><![CDATA[Едностаен апартамент с тераса в Меден рудник – зона А
+
+Компания Х представя на Вашето внимание едностаен апартамент в ж.к. Меден рудник – зона А, гр. Бургас.
+
+МЕСТОПОЛОЖЕНИЕ:
+Имотът се намира в ж.к. Меден рудник – зона А, гр. Бургас.
+
+СТРОИТЕЛСТВО:
+Апартаментът е разположен на седми етаж от общо тринадесет етажа. Сградата е с година на строителство 2025 г. и е достигнала етап Акт 15.
+
+РАЗПРЕДЕЛЕНИЕ:
+Жилището е с обща площ от 30 кв.м. и включва голямо помещение, баня с тоалетна и тераса.
+
+Имотът е подходящ както за лично ползване, така и за инвестиция с цел отдаване под наем.
+
+Заповядайте да Ви го покажем! Използвайки нашите услуги, ще получите персонален консултант, съдействие при кандидатстване за кредит от всички банки в България, консултации с интериорни дизайнери и подкрепа от екип, който ще се погрижи за необходимите документи по сделката. На Ваше разположение сме всеки ден, от понеделник до неделя, от 09:00 до 20:00 ч. Възползвайте се от безплатна консултация в нашия офис.
+
+ID: 88696]]></Description>
+            <Images>
+                <Image type="main">https://portal.xnvd.bg/files/property_files/Selling_properties88696/_file6b192d889d646-8548840_122106163_big-improved-stamped--1-.png</Image>
+            </Images>
+            <ImageChanged>1</ImageChanged>
+        </Item>
+        <Item>
+            <UniqueEstateID>114472</UniqueEstateID>
+            <OfferType>2</OfferType>
+            <OfferTypeName>продава</OfferTypeName>
+            <EstateType>6</EstateType>
+            <EstateTypeName>Двустаен апартамент</EstateTypeName>
+            <BuildType>2</BuildType>
+            <BuildTypeName>Тухла</BuildTypeName>
+            <Floor>6</Floor>
+            <FloorAll>7</FloorAll>
+            <Price>99000</Price>
+            <CurrencyID>4</CurrencyID>
+            <CurrencyName>EUR</CurrencyName>
+            <SurfaceAll>66</SurfaceAll>
+            <EstateRegion>11</EstateRegion>
+            <EstateRegionName>Бургас</EstateRegionName>
+            <EstateSubRegion>560</EstateSubRegion>
+            <EstateSubRegionName>Меден Рудник</EstateSubRegionName>
+            <BrokerID>335987</BrokerID>
+            <BrokerName>Клиентски Център</BrokerName>
+            <BrokerPhone>0887779990</BrokerPhone>
+            <WorksWithColleagues>1</WorksWithColleagues>
+            <WithCommission>1</WithCommission>
+            <ExclusiveContract>0</ExclusiveContract>
+            <Description><![CDATA[Югозападен двустаен апартамент с паркомясто в Меден рудник
+
+Компания Х представя на Вашето внимание двустаен апартамент с паркомясто в ж.к. Меден рудник, гр. Бургас.
+
+МЕСТОПОЛОЖЕНИЕ:
+Имотът се намира в ж.к. Меден рудник, гр. Бургас. От терасата се разкрива гледка към езеро Мандра.
+
+СТРОИТЕЛСТВО:
+Апартаментът е разположен на шести етаж от общо седем етажа.
+
+РАЗПРЕДЕЛЕНИЕ:
+Жилището е с обща площ от 66 кв.м. с включени общи части и включва просторна дневна с кухненски бокс, спалня с френски прозорци, баня със санитарен възел, коридор, склад и тераса с гледка към езеро Мандра.
+
+ИЗЛОЖЕНИЕ:
+Югозападно.
+
+ПАРКОМЯСТО:
+Към апартамента се предлага паркомясто с площ от 19 кв.м. То е широко, разположено на партерно ниво и с осигурен достъп до асансьора.
+
+УСЛОВИЯ ЗА ПЛАЩАНЕ:
+
+81 600 € – първоначално плащане на етап Акт 14, при подписване на договорни права;
+
+7 700 € – при Акт 15;
+
+7 700 € – при Акт 16.
+
+Посочените условия са за придобиване на апартамента и паркомястото заедно.
+
+Заповядайте да Ви го покажем! Използвайки нашите услуги, ще получите персонален консултант, съдействие при кандидатстване за кредит от всички банки в България, консултации с интериорни дизайнери и подкрепа от екип, който ще се погрижи за необходимите документи по сделката. На Ваше разположение сме всеки ден, от понеделник до неделя, от 09:00 до 20:00 ч. Възползвайте се от безплатна консултация в нашия офис.
+
+ID: 114472]]></Description>
+            <Images>
+                <Image type="main">https://portal.xnvd.bg/files/property_files/Selling_properties114472/_file6b193022239ac-8548840_122106163_big-improved-stamped--1--improved-stamped.png</Image>
             </Images>
             <ImageChanged>1</ImageChanged>
         </Item>
